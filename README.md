@@ -4,9 +4,9 @@ A wall-mounted dial with a pointer that always shows where the moon is: above th
 
 An ESP32 gets the time from the internet, works out the moon's position on the board itself, and turns a 28BYJ-48 stepper motor so the pointer aims along the moon's direction as projected onto your wall. A hall-effect sensor gives the pointer a fixed zero position, and a push button handles re-homing and setup.
 
-A blog post about this project is at garrysblog.com
+A blog post about this project is at [garrysblog.com](garrysblog.com)
 
-![Front view](MoonTrackFront2.jpg)
+![Front view](images/MoonTrackFront2.jpg)
 
 ![Back view](images/MoonTrackBack4.jpg)
 
