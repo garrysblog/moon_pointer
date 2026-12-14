@@ -6,7 +6,7 @@ An ESP32 gets the time from the internet, works out the moon's position on the b
 
 A blog post about this project is at garrysblog.com
 
-![Front view](MoonTrackFront2.jpg.jpg)
+![Front view](MoonTrackFront2.jpg)
 
 ![Back view](images/MoonTrackBack4.jpg)
 
